@@ -27,7 +27,7 @@ LinkSentinel is being made available for:
 Get LinkSentinel from your browser's official extension store:
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/linksentinel-link-checker/)
 - **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/linksentinel-%E2%80%93-suspicious/elgepihdifghbdpcbgoinlnajcpcoejb)
 
 ## Screenshots
